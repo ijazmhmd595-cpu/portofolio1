@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <title>Muhammad Ijaz — Digital Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="#hero" class="brand">ijaz<span>.</span></a>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#skills">Keahlian</a></li>
+          <li><a href="#projects">Project</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="Beralih ke mode terang" title="Beralih tema">
+          <i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true"></i>
+        </button>
+        <button id="mobile-toggle" class="mobile-toggle" type="button" aria-label="Buka menu" aria-expanded="false">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="status-dot"></span> PORTFOLIO • EKSIS 2026</div>
+          <p class="hero-kicker">HELLO, I'M MUHAMMAD IJAZ</p>
+          <h1>Ideas into<br><span>digital reality.</span></h1>
+          <p class="hero-description">Saya membangun pengalaman digital yang simpel, fungsional, dan punya karakter. Jelajahi proses belajar, keahlian, dan beberapa project pilihan saya.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn">Jelajahi Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <a href="#contact" class="btn-link">Hubungi saya <span>↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span><i class="fa-solid fa-location-dot"></i> Indonesia</span>
+            <span><i class="fa-solid fa-graduation-cap"></i> Sistem Informasi</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="profile-frame">
+            <img src="img.jpeg" alt="Foto profil Muhammad Ijaz" class="portrait-img">
+          </div>
+          <div class="floating-note note-top"><i class="fa-solid fa-code"></i><span>Learning<br><b>by building</b></span></div>
+          <div class="floating-note note-bottom"><span class="mini-bars">▂ ▄ ▆</span><span>Curious mind<br><b>Creative process</b></span></div>
+          <span class="visual-index">01 / INTRO</span>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-heading"><span class="section-number">01 — ABOUT</span><h2>Kenalan lebih<br><span>dekat.</span></h2></div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="lead">Saya mahasiswa Program Studi Sistem Informasi yang tertarik pada perpaduan teknologi, desain, dan pemecahan masalah.</p>
+            <p>Melalui program EKSIS, saya mempelajari pengembangan web mulai dari struktur HTML, tampilan responsif dengan CSS, interaksi menggunakan JavaScript, hingga menghubungkan form ke Supabase dan melakukan deployment melalui Vercel.</p>
+          </div>
+          <div class="info-panel">
+            <div class="info-item"><span>PROGRAM STUDI</span><strong>Sistem Informasi</strong></div>
+            <div class="info-item"><span>FOKUS</span><strong>Web Development & Cloud</strong></div>
+            <div class="info-item"><span>PROGRAM</span><strong>EKSIS 2026</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-tinted">
+      <div class="container">
+        <div class="section-heading"><span class="section-number">02 — TOOLKIT</span><h2>Tools yang saya<br><span>gunakan.</span></h2></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div><span class="skill-count">01</span><h3>Frontend</h3><p>Membangun tampilan web yang terstruktur, responsif, dan interaktif.</p><div class="tag-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Flexbox</span></div></article>
+          <article class="skill-card"><div class="skill-icon"><i class="fa-solid fa-database"></i></div><span class="skill-count">02</span><h3>Cloud & Database</h3><p>Mengelola data dan menghubungkan aplikasi dengan layanan backend.</p><div class="tag-list"><span>Supabase</span><span>PostgreSQL</span><span>REST API</span></div></article>
+          <article class="skill-card"><div class="skill-icon"><i class="fa-solid fa-rocket"></i></div><span class="skill-count">03</span><h3>Workflow</h3><p>Mengatur source code, kolaborasi, dan proses publikasi website.</p><div class="tag-list"><span>Git</span><span>GitHub</span><span>Vercel</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading project-heading">
+          <div><span class="section-number">03 — SELECTED WORK</span><h2>Project pilihan<span>.</span></h2></div>
+          <p>Beberapa eksplorasi dan karya yang menjadi bagian dari perjalanan belajar saya.</p>
+        </div>
+        <div class="project-list">
+          <article class="project-card"><div class="project-number">01</div><div class="project-main"><div class="project-topline"><span>WEB DEVELOPMENT</span><span>PROJECT EKSIS</span></div><h3>Personal Portfolio<br>Website</h3><p>Website portofolio dengan pergantian tema, formulir kontak yang terhubung ke Supabase, dan deployment melalui Vercel.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span></div></div><div class="project-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div></article>
+          <article class="project-card"><div class="project-number">02</div><div class="project-main"><div class="project-topline"><span>SYSTEM DESIGN</span><span>CONCEPT PROJECT</span></div><h3>Lab Inventory<br>Management</h3><p>Konsep sistem pencatatan aset laboratorium untuk mengelompokkan kondisi perangkat dan jadwal pemeliharaan.</p><div class="tag-list"><span>PostgreSQL</span><span>Supabase</span><span>Database Design</span></div></div><div class="project-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div></article>
+          <article class="project-card"><div class="project-number">03</div><div class="project-main"><div class="project-topline"><span>FRONTEND EXPERIMENT</span><span>LEARNING PROJECT</span></div><h3>Study Planner<br>Calculator</h3><p>Eksplorasi aplikasi interaktif untuk membantu memperkirakan kebutuhan anggaran dan biaya perkuliahan.</p><div class="tag-list"><span>JavaScript</span><span>CSS</span><span>Responsive UI</span></div></div><div class="project-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-tinted">
+      <div class="container">
+        <div class="section-heading"><span class="section-number">04 — SAY HELLO</span><h2>Punya ide?<br><span>Mari ngobrol.</span></h2></div>
+        <div class="contact-grid">
+          <div class="contact-intro">
+            <p class="lead">Ada pertanyaan, masukan, atau ingin berdiskusi tentang project? Kirim pesan lewat form ini.</p>
+            <div class="contact-decoration"><i class="fa-regular fa-paper-plane"></i><span>YOUR MESSAGE<br>STARTS HERE</span></div>
+          </div>
+          <div class="contact-column">
+            <div id="contact-alert" class="alert" style="display:none" role="alert"><span id="contact-alert-text"></span><button id="close-alert" class="alert-close" type="button" aria-label="Tutup notifikasi">&times;</button></div>
+            <form id="contact-form" novalidate>
+              <div class="form-group"><label for="name">Nama lengkap</label><input type="text" id="name" name="name" placeholder="Nama kamu" required maxlength="100"></div>
+              <div class="form-group"><label for="email">Alamat email</label><input type="email" id="email" name="email" placeholder="nama@email.com" required maxlength="100"></div>
+              <div class="form-group"><div class="label-line"><label for="message">Pesan</label><span id="char-count">0 / 1000</span></div><textarea id="message" name="message" placeholder="Tulis pesan kamu di sini..." rows="5" required maxlength="1000"></textarea></div>
+              <button type="submit" id="submit-btn" class="btn submit-btn">Kirim pesan <i class="fa-solid fa-arrow-right"></i></button>
+            </form>
+            <div class="guestbook">
+              <div class="guestbook-heading"><h3>Pesan terbaru</h3><span>GUESTBOOK</span></div>
+              <p class="guestbook-note">Alamat email pengunjung disamarkan untuk menjaga privasi.</p>
+              <div class="message-list" id="message-list"><p>Memuat pesan...</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a href="#hero" class="brand">ijaz<span>.</span></a>
+      <p>© <span id="current-year">2026</span> Muhammad Ijaz · EKSIS 2026</p>
+      <div class="footer-links">
+        <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://instagram.com/username" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://github.com/username" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
